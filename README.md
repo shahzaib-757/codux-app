@@ -50,3 +50,4 @@ Project set up:
 - In Codux, open the repository as a Codux project
 - Run the "Install" script in Codux (or `npm i` on the command line) to install the project dependencies
 - Follow along with the webinar! Use the branches if needed to catch up or "reset" to a checkpoint.
+# codux-project
